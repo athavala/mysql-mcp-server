@@ -1,0 +1,16 @@
+    {
+      "servers": {
+        "mysql-DB-Server": {
+          "command": "python",
+          "args": ["C:/Python/test/selfstudy/databaseMCP.py"],
+           "env": {
+            "DB_HOST": "localhost",
+            "DB_USER": "root",
+            "DB_PASSWORD": "password",
+            "DB_NAME": "testing",
+            "DB_PORT": "3306"
+           }
+
+        }
+      }
+    }
